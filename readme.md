@@ -140,3 +140,5 @@ Please use the [Link Suggestion Form](https://airtable.com/shryEZ28iLgjBbTCE) to
 #### [Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
 
 You are free to share & alter this, as long as you give credit & keep same license.
+
+- [Dizyno Panel](https://github.com/MohammadMehdiArjmandManesh1386/claudeflare-dizynopanel) - Modern Cloudflare Workers & Sing-box VPN Panel with Interactive Telegram Bot.
