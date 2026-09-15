@@ -43,6 +43,7 @@ Please use the [Link Suggestion Form](https://airtable.com/shryEZ28iLgjBbTCE) to
 
 - [Edgesearch](https://github.com/wilsonzlin/edgesearch) [search, WASM, Rust] - Full-text search using, WebAssembly & Roaring Bitmaps.
 - [placeholders.dev](https://placeholders.dev/) [service, REST, JS] ([source](https://github.com/Cherry/placeholders.dev)) - Generate custom SVG placeholder images.
+- [Stanza](https://stanzaapi.com) [service, REST, API, TypeScript] - Sub-2ms deterministic B2B micro-API platform for financial and healthcare EDI standards (ISO 20022, X12, GLEIF LEI).
 - [ wilsonzlin/edgesearch](https://github.com/wilsonzlin/edgesearch) [REST, service, Rust] - Full text search API using WebAssembly.
 - [Axios uses CfWorkers](https://www.axios.com/new-axios-website-google-amp-563e62ba-8708-4965-8f5e-3216bd268383.html) [article] - "gradual rollout, perform A/B testing, and perform ESI-style page-stitching".
 - [Built with Workers Showcase](https://workers.cloudflare.com/built-with/) [GraphQL, GatsbyJS, ReactJS, JS] ([source](https://github.com/cloudflare/built-with-workers)) - Websites & projects built with Cloudflare Workers.
